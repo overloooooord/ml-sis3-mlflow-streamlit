@@ -1,0 +1,47 @@
+{
+  "tracking_uri": "sqlite:////home/tair/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Telegram Desktop/xz/ML_Submissions_Abutalifuly_Yeraly/ml-sis3-mlflow-streamlit/mlflow.db",
+  "experiment_name": "QALQAN_Guard_Fraud_Detection",
+  "registered_model": "QALQAN_Guard_Fraud_Detector",
+  "champion_version": "1",
+  "runs": [
+    {
+      "run_name": "LogReg_Baseline",
+      "run_id": "ba34866dd50a400aa8f62b188560ee06",
+      "registry_name": "QALQAN_Guard_Fraud_Detector",
+      "registry_version": "1",
+      "params": {
+        "model_type": "LogisticRegression",
+        "C": 1.0,
+        "max_iter": 1000,
+        "class_weight": "balanced"
+      },
+      "metrics": {
+        "accuracy": 0.958,
+        "precision": 0.6552,
+        "recall": 0.9744,
+        "f1_score": 0.7835,
+        "roc_auc": 0.9912
+      }
+    },
+    {
+      "run_name": "RandomForest_Champion",
+      "run_id": "02fe9cd5a057418abf4ccbd0e01d528d",
+      "registry_name": "QALQAN_Guard_Fraud_Detector",
+      "registry_version": "2",
+      "params": {
+        "model_type": "RandomForestClassifier",
+        "n_estimators": 150,
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "metrics": {
+        "accuracy": 0.96,
+        "precision": 0.7714,
+        "recall": 0.6923,
+        "f1_score": 0.7297,
+        "roc_auc": 0.9804
+      }
+    }
+  ]
+}
